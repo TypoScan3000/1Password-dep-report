@@ -17,7 +17,7 @@ func ReadGopkg(filepath string) (*models.Pkg, error) {
 
 	var pkg models.Pkg
 	if err := toml.Unmarshal(pkgData, &pkg); err != nil {
-		return nil, errors.Wrap(err, "Failed to json.Unmarshal pkg data")
+		return nil, errors.Wrap(err, "Failed to toml.Unmarshal pkg data")
 	}
 
 	return &pkg, nil
